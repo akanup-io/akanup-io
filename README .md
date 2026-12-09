@@ -1,1 +1,0 @@
-# Hi My Name is Anup Khatiwada, BsCs.IT Sem-I
