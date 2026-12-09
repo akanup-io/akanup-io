@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anup</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a href="#home" class="brand">Anup</a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#home" class="nav-link is-active">Home</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#hobbies" class="nav-link">Hobbies</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+  </header>
+
+  <main class="page-grid">
+    <!-- Left side: Home anchor + 2D picture -->
+    <aside id="home" class="home-column">
+      <div class="portrait-wrap" data-depth="portrait">
+        <img
+          src="./assets/anup-portrait.jpg"
+          alt="2D portrait of Anup"
+          class="portrait-img"
+        />
+      </div>
+
+      <div class="home-details">
+        <p class="place-note">Based in Kathmandu</p>
+        <h1>Anup</h1>
+        <p class="bio">
+          I build small, fast web tools and spend time learning how things work
+          under the hood. This site holds a few things I made, what I do outside
+          work, and how to reach me.
+        </p>
+      </div>
+    </aside>
+
+    <!-- Right side: 3D scroll stage -->
+    <div class="scroll-stage">
+      <section id="projects" class="depth-panel" data-section="projects">
+        <div class="panel-inner" data-card>
+          <p class="section-label">Projects</p>
+          <h2>Things I’ve Built</h2>
+
+          <article class="project-item">
+            <h3>Local Expense Log</h3>
+            <p>
+              A plain browser tracker for daily spending that saves straight to
+              <code>localStorage</code> with CSV export—no accounts or cloud
+              sync needed.
+            </p>
+            <p class="meta">HTML · CSS · Vanilla JS</p>
+            <div class="links">
+              <a href="https://github.com/yourusername/expense-log">Source</a>
+            </div>
+          </article>
+
+          <article class="project-item">
+            <h3>Trail &amp; Weather Notes</h3>
+            <p>
+              Lightweight weekend route planner combining elevation notes and
+              forecast checks into one readable view.
+            </p>
+            <p class="meta">JavaScript · REST API</p>
+            <div class="links">
+              <a href="https://github.com/yourusername/trail-notes">Source</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="hobbies" class="depth-panel" data-section="hobbies">
+        <div class="panel-inner" data-card>
+          <p class="section-label">Hobbies</p>
+          <h2>Outside the Screen</h2>
+          <p>
+            When I step away from code, I usually go for long walks around town,
+            take candid street and landscape photos, read history or essays, and
+            try cooking simple meals from scratch.
+          </p>
+        </div>
+      </section>
+
+      <section id="contact" class="depth-panel" data-section="contact">
+        <div class="panel-inner" data-card>
+          <p class="section-label">Contact</p>
+          <h2>Say Hello</h2>
+          <p>
+            If you want to talk about a project, share feedback, or just say
+            hi, send an email or find me on GitHub.
+          </p>
+          <ul class="contact-list">
+            <li>Email: <a href="mailto:anup@example.com">anup@example.com</a></li>
+            <li>GitHub: <a href="https://github.com/yourusername">github.com/yourusername</a></li>
+          </ul>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
